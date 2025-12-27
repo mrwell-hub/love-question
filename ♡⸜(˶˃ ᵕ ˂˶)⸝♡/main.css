@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Segoe UI", sans-serif;
+    overflow: hidden;
+}
+
+.card {
+    background: white;
+    padding: 40px 60px;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+    text-align: center;
+    position: relative;
+    max-width: 90%;
+}
+
+h1 {
+    margin: 0;
+    color: #1e3c72;
+    font-size: 28px;
+}
+
+.buttons {
+    margin-top: 40px;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    position: relative;
+}
+
+button {
+    padding: 14px 34px;
+    font-size: 16px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+#yes {
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    color: white;
+}
+
+#no {
+    background: linear-gradient(135deg, #ef4444, #b91c1c);
+    color: white;
+    position: relative;
+}
+
+/* 🎆 SALYUT */
+.launcher {
+    position: fixed;
+    bottom: 0;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: gold;
+    animation: shoot 1.3s ease-out forwards;
+}
+
+.left {
+    left: 30px;
+}
+
+.right {
+    right: 30px;
+}
+
+@keyframes shoot {
+    to {
+        transform: translateY(-450px) scale(6);
+        opacity: 0;
+    }
+}
+
+/* 📱 MEDIA */
+@media (max-width: 600px) {
+    .card {
+        padding: 30px 20px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .buttons {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
